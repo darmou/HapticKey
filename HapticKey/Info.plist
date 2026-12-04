@@ -30,6 +30,8 @@
 	<string>NSApplication</string>
 	<key>SUPublicDSAKeyFile</key>
 	<string>dsa_pub.pem</string>
+	<key>SUPublicEDKey</key>
+	<string>t8LkSm9pTTuAxXSWu/RZ5YJjJZzq1nyPUTSxatO+l3E=</string>
 	<key>SUFeedURL</key>
 	<string>https://raw.githubusercontent.com/niw/HapticKey/sparkle/appcast.xml</string>
 	<key>HTKBuildTimestamp</key>
